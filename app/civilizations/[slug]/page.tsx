@@ -87,11 +87,12 @@ const data: Record<string, Civilization> = {
         source: "Wikimedia Commons",
       },
       {
-        src: commons("Ishtar Gate of Babylon.jpg"),
+        // Corrected: this is an existing Wikimedia Commons filename.
+        src: commons("Ishtar or Babylon Gate.jpg"),
         title: "The Ishtar Gate",
         description:
-          "A monumental ceremonial gate associated with Babylon under Nebuchadnezzar II.",
-        source: "Wikimedia Commons",
+          "A monumental gate associated with ancient Babylon and the city's history under Nebuchadnezzar II.",
+        source: "Wikimedia Commons — Narjes Ahmed (CC BY-SA 4.0)",
       },
     ],
   },

@@ -8,7 +8,7 @@ const sections = [
     description:
       "Travel millions of years into the past and discover the ancient relatives who shaped humanity.",
     image:
-      "https://images.unsplash.com/photo-1535338454770-8be927b5a00b?w=1200&q=85",
+      "https://www.sapiens.org/app/uploads/2023/05/01_Evolution-depicted-on-museum-wall-1.jpg",
     href: "/human-history",
     label: "EXPLORE HUMAN ORIGINS",
   },
@@ -48,15 +48,14 @@ export default function HomePage() {
   return (
     <main className="home-page">
       <header className="navbar">
-        <Link href="/" className="brand">
-          <span className="brand-symbol">H</span>
-          <span>
+        <Link href="/" className="brand" aria-label="HISTORIA home">
+          <span className="brand-copy">
             <strong>HISTORIA</strong>
             <small>THE STORY OF HUMANITY</small>
           </span>
         </Link>
 
-        <nav className="nav-links">
+        <nav className="nav-links" aria-label="Main navigation">
           <Link href="/">Home</Link>
           <Link href="/human-history">Human Evolution</Link>
           <Link href="/civilizations">Civilizations</Link>
@@ -64,7 +63,7 @@ export default function HomePage() {
         </nav>
 
         <Link href="/human-history" className="nav-cta">
-          BEGIN EXPLORING <span>↗</span>
+          BEGIN EXPLORING <span aria-hidden="true">↗</span>
         </Link>
       </header>
 
@@ -93,7 +92,7 @@ export default function HomePage() {
 
           <div className="hero-actions">
             <Link href="/human-history" className="primary-btn">
-              EXPLORE HUMAN EVOLUTION <span>↗</span>
+              EXPLORE HUMAN EVOLUTION <span aria-hidden="true">↗</span>
             </Link>
 
             <Link href="/civilizations" className="secondary-btn">
@@ -104,12 +103,12 @@ export default function HomePage() {
 
         <div className="hero-bottom">
           <span>ONE PLANET. MILLIONS OF STORIES.</span>
-          <span>SCROLL TO EXPLORE ↓</span>
+          <span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
         </div>
       </section>
 
       <section className="home-intro">
-        <div>
+        <div className="intro-heading">
           <p className="eyebrow">A JOURNEY THROUGH TIME</p>
           <h2>
             The story of us
@@ -118,7 +117,7 @@ export default function HomePage() {
           </h2>
         </div>
 
-        <p>
+        <p className="intro-description">
           From the first human ancestors to the rise of powerful
           civilizations, history is a story of survival,
           imagination, innovation and change. Step into the
@@ -133,7 +132,9 @@ export default function HomePage() {
             <h2>Choose your chapter.</h2>
           </div>
 
-          <span>04 CHAPTERS</span>
+          <span className="chapter-count">
+            <strong>04</strong> CHAPTERS
+          </span>
         </div>
 
         <div className="collection-grid">
@@ -162,7 +163,8 @@ export default function HomePage() {
                 <p>{section.description}</p>
 
                 <span className="collection-link">
-                  {section.label} <span>↗</span>
+                  {section.label}
+                  <span aria-hidden="true">↗</span>
                 </span>
               </div>
             </Link>
@@ -174,7 +176,7 @@ export default function HomePage() {
         <p className="eyebrow">THE ARCHIVE IS OPEN</p>
 
         <h2>
-          History isn't
+          History isn&apos;t
           <br />
           <span>just the past.</span>
         </h2>
@@ -185,13 +187,13 @@ export default function HomePage() {
         </p>
 
         <Link href="/human-history" className="primary-btn">
-          BEGIN THE JOURNEY <span>↗</span>
+          BEGIN THE JOURNEY <span aria-hidden="true">↗</span>
         </Link>
       </section>
 
-      <footer className="footer">
-        <Link href="/" className="footer-brand">
-          HIST<span>O</span>RIA
+      <footer className="footer home-footer">
+        <Link href="/" className="footer-brand" aria-label="HISTORIA home">
+          HISTORIA
         </Link>
 
         <p>AN ARCHIVE OF HUMANITY, THROUGH TIME.</p>
